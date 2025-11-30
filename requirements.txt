@@ -1,0 +1,7 @@
+fastapi==0.95.2
+uvicorn==0.22.0
+cryptography==41.0.3
+pyjwt[crypto]==2.8.0
+jwcrypto==1.5.6
+pydantic==1.10.12
+requests==2.31.0

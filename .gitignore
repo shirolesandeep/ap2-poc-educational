@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Keys and sensitive files (never commit)
+*.pem
+*.jwk
+user_priv.pem
+user_jwk.json
+user_jwk_pub.json
+
+# OS/editor files
+.vscode/
+.idea/
+.DS_Store
